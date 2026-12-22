@@ -52,7 +52,7 @@ Diez laboratorios propios con código abierto, pruebas automáticas y datos de u
 | [deltawhy](https://github.com/carlosatencia27/deltawhy) | Compara dos versiones de un dataset y explica qué cambió y por qué |
 | [prompt-heats](https://github.com/carlosatencia27/prompt-heats) | Encuentra el mejor prompt por eliminatorias, gastando menos en pruebas |
 
-## 🖥️ Aplicaciones de escritorio
+## 💻 Aplicaciones de escritorio
 
 | Proyecto | Qué hace |
 |---|---|
