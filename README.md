@@ -2,9 +2,9 @@
 
 **Estudiante de Ingeniería de Software con enfoque en ciberseguridad** · Colombia
 
-Construyo herramientas que detectan ataques, protegen aplicaciones y revisan código antes de desplegarlo. Cada proyecto se puede ejecutar, tiene pruebas automáticas y explica en su README qué problema resuelve y cuáles son sus límites.
+Construyo herramientas que detectan ataques, protegen aplicaciones y revisan código antes de desplegarlo. Cada proyecto se puede ejecutar y tiene pruebas automáticas. La mayoría documenta también sus límites.
 
-> **In English:** Software Engineering student focused on cybersecurity, based in Colombia. I build tools for threat detection, application security and DevSecOps. Every project runs locally, has automated tests and documents its own limitations. Open to opportunities in software development and security.
+> **In English:** Software Engineering student focused on cybersecurity, based in Colombia. I build tools for threat detection, application security and DevSecOps. Every project runs locally and has automated tests; most document their own limitations. Open to opportunities in software development and security.
 
 ## Proyectos destacados
 
